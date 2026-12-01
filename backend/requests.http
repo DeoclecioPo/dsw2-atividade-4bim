@@ -1,0 +1,24 @@
+@url = http://localhost:3000
+
+### Assinar a newsletter
+POST {{url}}/newsletter
+Content-Type: application/json
+
+{
+  "email": "ana.paula@gmail.com"
+}
+
+### Cadastrar produto
+POST {{url}}/produtos
+Content-Type: application/json
+
+{
+  "nome": "Smartphone Samsung Galaxy A16 128 GB",
+  "slug": "smartphone-samsung-galaxy-a16-128gb",
+  "preco": 1099.9,
+  "estoque": 25,
+  "marca": "Samsung",
+  "modelo": "Galaxy A16",
+  "descricao": "Smartphone com tela de 6,7 polegadas, 128 GB de armazenamento e 4 GB de RAM.",
+  "capa": "https://picsum.photos/seed/galaxy-a16/600/400"
+}

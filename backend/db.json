@@ -1,0 +1,37 @@
+{
+  "newsletter": [
+    {
+      "id": "_TgGupNbYoY",
+      "email": "joao.marcos@gmail.com"
+    },
+    {
+      "email": "willier.g@aluno.ifsp.edu.br",
+      "id": "JQiNi967xxk"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "gKUPUgGpx1Y",
+      "nome": "Camisa Palmeiras 2026",
+      "slug": "camisa-palmeiras-2026",
+      "preco": 349.9,
+      "estoque": 20,
+      "marca": "Puma",
+      "modelo": "Torcedor Masculina",
+      "descricao": "Camisa oficial do Palmeiras, verde, com escudo bordado.",
+      "capa": "https://picsum.photos/seed/palmeiras/600/400"
+    },
+    {
+      "nome": "hotwheels",
+      "slug": "rodas-quentes",
+      "preco": 22.99,
+      "estoque": 1,
+      "marca": "rodas-ferventes",
+      "modelo": "Hot-Wheels",
+      "descricao": "rodas-quente supreme",
+      "capa": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh4n_4vl5Qm-5Nc0Uof8QJNQo-WBEPNi4eJH32YXfi4pB-PL6zByhIu_k&s=10",
+      "id": "taqo5t_HxUg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
